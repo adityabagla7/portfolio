@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "build:pages": "VITE_BASE_PATH=/portfolio/ tsc -b && vite build",
+    "deploy": "npm run build:pages && gh-pages -d dist"
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.0",
@@ -28,6 +30,7 @@
     "@types/three": "^0.185.1",
     "@vitejs/plugin-react": "^6.0.3",
     "autoprefixer": "^10.5.4",
+    "gh-pages": "^6.3.0",
     "oxlint": "^1.71.0",
     "postcss": "^8.5.23",
     "tailwindcss": "^4.3.3",
