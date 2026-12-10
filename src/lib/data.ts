@@ -73,7 +73,7 @@ export const experience = [
   },
   {
     company: "JPMorgan Chase & Co.",
-    role: "Tech Intern",
+    role: "Junior Analyst Intern",
     period: "Jan 2026 — Jun 2026",
     log: "experience/jpmorgan.log",
     bullets: [
