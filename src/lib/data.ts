@@ -13,6 +13,7 @@ export const skills = {
   tools: [
     "AWS",
     "gRPC",
+    "Spring Boot",
     "GraphQL",
     "REST APIs",
     "MySQL",
@@ -58,6 +59,18 @@ export const tickerSeed = [
 
 
 export const experience = [
+  {
+    company: "Jupiter Money",
+    role: "Software Development Engineer I",
+    period: "Jul 2026 — Present",
+    log: "experience/jupiter.log",
+    bullets: [
+      "Designed and implemented data platform optimizations that significantly reduced Databricks and wider infrastructure costs.",
+      "Built an AI customer-support agent that responds to users and reduces manual customer-support agent effort.",
+      "Built an in-house operations reconciliation system, replacing a third-party vendor dependency and reducing cost.",
+      "Designed and built an Infra Hub that tracks daily usage and cost of all services (AWS, Databricks, etc.) and catches breakages early, with one view for the whole team.",
+    ],
+  },
   {
     company: "JPMorgan Chase & Co.",
     role: "Tech Intern",
